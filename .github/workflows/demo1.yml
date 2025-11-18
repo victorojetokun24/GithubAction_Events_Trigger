@@ -1,5 +1,9 @@
-name: Events Demo 1
-on: ...
+name: Events Demo 1 # Name of the workflow
+on: # Define events that trigger the workflow
+  pull_request: # Trigger workflow on pull request events
+    types: # Specify pull request event types to trigger the workflow
+      - opened # Trigger on pull request opened event
+  workflow_dispatch: # Allow manual triggering of the workflow
 jobs:
   deploy:
     runs-on: ubuntu-latest
